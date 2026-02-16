@@ -1,0 +1,22 @@
+@font-face {
+    font-family: v;
+    src: url(Fonts/Roboto-MediumItalic.ttf);
+}
+
+h1{
+    font-family: v, Tahoma, sans-serif;
+    border-style: solid;
+    border-width: 2.75px;
+    border-radius: 10px;
+    border-top-left-radius: 1px;
+
+}
+
+p{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular';
+    font-size: 2em;
+    font-weight: bold;
+    font-style: oblique;
+    border: 4px dashed burlywood
+
+}

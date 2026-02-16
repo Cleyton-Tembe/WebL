@@ -1,0 +1,45 @@
+#container{
+    border: 2px solid;
+}
+
+#container > p{ 
+    background-color: blueviolet;
+}
+
+#DC{
+
+    padding: 0px 30px;
+    border-radius: 25px;
+    margin-left: 50px;
+
+}
+
+#DC :hover{
+
+}
+a:link{
+    color: brown;
+}
+a:hover{
+    color: black;
+    font-size: 2em;
+
+}
+a:active{
+    font-size: 1.2em;
+    color: blueviolet;
+}
+a:visited{
+    color: chartreuse;
+}
+h1::first-letter{
+    font-weight: 100;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+}
+h1::selection{
+    background-color: aqua;
+}
+h1::after{
+    content: "s";
+}

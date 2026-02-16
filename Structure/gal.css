@@ -1,0 +1,20 @@
+.fotos{
+    display: inline-block;
+    margin: 23px;
+    border-color: black;
+    border: solid;
+}
+
+#text{
+    padding: 5px;
+    text-align: center;
+    text-decoration: underline;
+    text-transform: lowercase;
+    color: aquamarine;
+}
+.fotos:hover{
+    border-color: chartreuse;
+}
+body{
+    background-color: blue;
+}

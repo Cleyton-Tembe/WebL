@@ -1,0 +1,70 @@
+.father{
+
+    display: flex;
+    flex-wrap: wrap;
+    flex: 1;
+    margin: 100px auto;
+    width: 90%;
+    max-width: 1080px;
+    background-color: aqua;
+    border: 2px solid #777;
+    gap: 10px;
+
+}
+
+.father > div{
+    flex: 1;
+}
+
+.c1, .c2, .c3{
+
+    display: flex;
+    gap: 10px;
+    flex: 1;
+    flex-wrap: wrap;
+    border: 2px solid;
+    min-width: 330px;
+}
+
+
+.blockS{
+
+    background-color: cadetblue;
+    min-width: 165px;
+    height: 160px;
+
+
+}
+
+.bar{
+
+    min-width: 330px;
+    height: 80px;
+    background-color: chocolate;
+
+}
+
+.blockM{
+
+    min-width: 340px;
+    height: 330px;
+    background-color: teal;
+
+}
+
+.blockT{
+
+    min-width: 330px;
+    height: 165px;
+    background-color: tomato;
+
+}
+
+.blockM, .blockS, .blockT, .bar{
+
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}

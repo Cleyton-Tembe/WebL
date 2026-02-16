@@ -1,0 +1,43 @@
+div{
+    min-width: 200px;
+    height: 200px;
+}
+
+.one{
+    background: purple;
+    flex: 1;
+}
+
+.two{
+    background: orange;
+    flex: 1;
+}
+
+.three{
+    background: cyan;
+    flex: 1.5;
+    min-width: 300px;
+    height: 100px;
+}
+
+.flex-boxes{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: 20px;
+}
+
+.father{
+
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.col1{
+
+    width: 33.3%;
+    height: 200px;
+    display: flex;
+
+}

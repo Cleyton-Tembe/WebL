@@ -1,0 +1,13 @@
+body{
+
+    background-image: url(reso.jpg);
+    background-repeat: no-repeat;
+    background-size:contain;
+    
+}
+
+p{
+
+    color: aqua;
+
+}

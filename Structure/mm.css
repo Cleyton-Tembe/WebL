@@ -1,0 +1,38 @@
+.content a{
+
+    text-decoration-line: none;
+    color: black;
+    display: block;
+    padding: 5px 50px;
+    background-color: aqua;
+
+}
+
+.content a:hover{
+    background-color: hsl(0, 11%, 80%);
+}
+.menu {
+    position: absolute;
+}
+.content {
+
+    display: none;
+    
+}
+
+.menu:hover .content{
+    display: block;
+}
+
+.menu button{
+
+    padding: 5px 10px;
+    border-radius: 4px;
+
+}
+.menu:hover button{
+    background-color: chocolate;
+}
+.menu .content{
+    box-shadow: 10px 5px;
+}

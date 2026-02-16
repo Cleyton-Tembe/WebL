@@ -1,0 +1,16 @@
+.container{
+
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+    border: 5px solid violet;
+
+}
+
+.container p{
+
+    background-color: aqua;
+    border: 5px solid;
+
+}

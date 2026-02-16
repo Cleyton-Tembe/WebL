@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+
+    height: 100vh;
+    width: 100%;
+    background: url(simple.jpg) no-repeat;
+    background-position: center;
+    background-size: cover;
+
+}
+
+.navbar{
+
+    display: flex;
+    justify-content: space-between;
+    width: 85%;
+    padding: 20px 0;
+    align-items: center;
+    margin: auto;
+
+}
+
+
+.navbar ul li a{
+
+    text-decoration: none;
+    color: white;
+    position: relative;
+
+}
+
+.navbar ul li{
+
+    display: inline-block;
+    margin: 0 20px;
+    text-transform: uppercase;
+
+}
+
+.navbar ul li a::after{
+
+    content: '';
+    background: #009688;
+    height: 3px;
+    width: 0;
+    left: 0;
+    bottom: -10px;
+    position: absolute;
+    transition: width 0.3s ease-in-out;
+
+}
+
+.navbar ul li a:hover::after{
+
+    width: 100%;
+
+}
+
+.content{
+
+    top: 50%;
+    transform: translateY(-50%);
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    color: white;
+
+}
+
+.content h1{
+
+    font-size: 70px;
+
+}
+
+.content p{
+
+    font-size: 18px;
+    font-weight: 100;
+    margin: 20px auto;
+
+}
+
+.btns{
+
+    margin-top: 30px;
+
+}
+
+.btns button{
+
+    padding: 12px 25px;
+    margin: 0 20px;
+    border-radius: 30px;
+    border: 2px solid #009688;
+    cursor: pointer;
+    position: relative;
+    background: transparent;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    position: relative;
+    display: inline-block;
+    overflow: hidden;
+
+}
+
+.btns span{
+
+    background: #009688;
+    height: 100%;
+    width: 0;
+    left: 0;
+    bottom: 0;
+    border-radius: 30px;
+    position: absolute;
+    z-index: -1;
+    transition: width 0.5s ease-in-out;
+
+}
+
+.btns span::after{
+
+    content: '';
+    background: #009688;
+    left: 0;
+    bottom: 0;
+    position: absolute;
+
+}
+
+.btns button:hover{
+
+    border: none;
+}
+
+.btns button:hover span{
+
+    width: 100%;
+
+}
+
+

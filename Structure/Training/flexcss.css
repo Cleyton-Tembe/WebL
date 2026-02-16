@@ -1,0 +1,67 @@
+.blockS{
+
+    min-width: 165px;
+    height: 160px;
+    background-color: plum;
+
+}
+
+.blockT{
+
+    background-color: yellow;
+    min-width: 330px;
+    height: 165px;
+
+}
+
+.Sbar{
+
+    min-width: 330px;
+    height: 80px;
+    background-color: greenyellow;
+
+}
+
+.blockM{
+
+    min-width: 330px;
+    height: 330px;
+    background-color: palevioletred;
+
+}
+
+.father{
+
+    display: flex;
+    gap: 10px;
+    flex: 1;
+    width: 90%;
+    flex-wrap: wrap;
+    margin: 100px auto;
+    max-width: 1080px;
+
+}
+
+.c1, .c2, .c3{
+
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    min-width: 330px;
+
+}
+
+.father > div{
+
+    flex: 1;
+
+}
+
+.blockM, .blockS, .blockT, .Sbar{
+
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}

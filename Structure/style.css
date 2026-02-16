@@ -1,0 +1,40 @@
+
+h1{
+    text-shadow: 10px 5px 5px hsl(261, 100%, 49%), -4px -5px 10px hsl(239, 35%, 100%);
+    
+}
+
+body{
+    background-image: url(TelePrin.png);
+    background-repeat: repeat;
+}
+
+#hey{
+
+    width: 100px;
+    height: 100px;
+    background-color: cadetblue;
+    box-shadow: 10px 5px 4px hsl(210, 100%, 34%);
+
+}
+
+#box1{
+
+    width: 100px;
+    height: 100px;
+    background-color: brown;
+    margin-top: 15px;
+    border: 12px;
+    border-color: aquamarine;
+
+}
+
+#box2{
+
+    height: 100px;
+    width: 100px;
+    background-color: chocolate;
+    margin-top: 12px;
+
+}
+

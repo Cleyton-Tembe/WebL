@@ -1,0 +1,49 @@
+.container{
+    display: flex;
+    flex-direction: row-reverse
+}
+.box{
+    height: 100px;
+    width: 100px;
+    margin: 5px;
+    border-radius: 5px;
+    font-size: 5em;
+}
+#box1{
+    text-align: center;
+    border: solid;
+    background-color: aqua;
+
+}
+#box2{
+    text-align: center;
+    border: solid;
+    background-color: rgb(208, 255, 0);
+
+}
+#box3{
+    text-align: center;
+    border: solid;
+    background-color: rgb(255, 0, 128);
+
+}
+#box4{
+    text-align: center;
+    border: solid;
+    background-color: aqua;
+    
+
+}
+
+#box1:hover{
+    animation-name: slideUp;
+    animation-duration: 1s;
+    
+}
+
+@keyframes slideUp{
+
+    to{ transform: translatey(-50px);}
+         
+
+}
